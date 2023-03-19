@@ -1,13 +1,21 @@
 Welcome to the DungeonRestoration_Game wiki!
 
 Here were our original basic ideas written in class:
+
 **Team Name:** Dungeoneers
+
 **Team Members:** Riley Williams, Jack Mercer, Nathan Cattell, Isaiah Zimmermann
+
 **Team Roles:**
+
 _Producer_ – Jack
+
 _Tech Lead_ – Nathan
+
 _Art Lead_ – Isaiah
+
 _Design Lead_ – Riley
+
 _Test Lead_ – Jack & Isaiah
 
 **Game concept:**
