@@ -1,0 +1,2 @@
+When setting up a new Scene,
+Ensure all Components inside the Essential Folder within prefabs are imported into your scene. (Missing Components can lead to errors about missing references and scripts that the game is looking for.)
