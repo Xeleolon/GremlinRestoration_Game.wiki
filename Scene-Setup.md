@@ -1,4 +1,4 @@
-# When setting up a new Scene, #
+## When setting up a new Scene, ##
    > Select the Standard (URP) template, 
    > Delete the Main Camera, and Ensure all Components inside the Essential Folder, 
    > under Prefabs, are imported into your scene. 
