@@ -17,8 +17,11 @@ UI & Hands Layout
 
 ## What we still need: ##
 Finalising the staff
+
 Character appearance
+
 More Props
+
 Traps
 
 
