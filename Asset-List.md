@@ -2,6 +2,7 @@
 # Traps: #
 
 Floor Spike Trap
+
 Wall Spike Trap
 
 Arrow Trap
