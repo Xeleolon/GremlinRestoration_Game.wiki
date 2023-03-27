@@ -1,4 +1,4 @@
-*Movement * 
+* Movement * 
 = W, A, S, D
 **jump** = Space
 **Sprint **= Shift
