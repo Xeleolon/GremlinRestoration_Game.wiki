@@ -1,6 +1,9 @@
 ## When setting up a new Scene, ##
-### One ###
+### Scene Type ###
   > Select the Standard (URP) template, 
-  > Delete the Main Camera, and Ensure all Components inside the Essential Folder, 
-  > under Prefabs, are imported into your scene. 
+### Remove Unnecessary ###
+  > Delete the Main Camera
+### Import Essentials ###
+  > Ensure all Components inside the Essential Folder under Prefabs, are imported into your scene.
+### If You Don't Follow ###
   > (Missing Components can lead to errors about missing references and scripts the game is looking for.) 
