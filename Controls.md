@@ -1,6 +1,6 @@
 # Movement #
 W, A, S, D
-# jump #
+# Jump #
 Space
 # Sprint #
 Shift
