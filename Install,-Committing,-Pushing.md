@@ -7,6 +7,7 @@
 # Committing Pushing #
  1. Go to changes
  2. Add a Summary which will be (Your Branch Name)(A Capital V for version)(version number in 100) e.g. mainV020
- 3. In Description summary of new changes to the version
- 4. Commit to Branch
- 5. once committed Push Origin
+ 3. In the Description summary of new changes to the version
+ 4. Unless allowed do not commit to the MAIN Branch create a new branch, (can be found under the current branch tab)
+ 5. Commit to Branch
+ 6. once committed, Push Origin
