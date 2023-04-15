@@ -15,6 +15,22 @@ UI & Hands Layout
 ![image (3)](https://user-images.githubusercontent.com/127724850/227870259-969beb4e-c012-48f2-afa3-b6882bc5f0c8.png)
 ![image](https://user-images.githubusercontent.com/127724850/227870263-df2266fa-31ac-476e-b677-a227832cbd92.png)
 
+UI Tool Icons
+_ First version _
+![Destroy 1](https://user-images.githubusercontent.com/127724850/232242409-779b54d6-3c4d-46ff-9dcc-21b7af4e5052.png)
+![Destroy 2](https://user-images.githubusercontent.com/127724850/232242413-93fa88f4-6f84-42ae-ae17-739770e1c74a.png)
+![Repair 1](https://user-images.githubusercontent.com/127724850/232242417-04e13a80-7657-4fe5-8593-351490514b09.png)
+![Repair 2](https://user-images.githubusercontent.com/127724850/232242422-cc485d8d-b7c1-46f3-bb94-b51fe1c429a5.png)
+![Replenish 1](https://user-images.githubusercontent.com/127724850/232242426-e6b886e6-2753-4191-912f-0a35a4e64872.png)
+![Replenish 2](https://user-images.githubusercontent.com/127724850/232242429-f66307a4-6a3b-4c73-9689-6258c2a358e3.png)
+
+_ Second version _
+![Destroy](https://user-images.githubusercontent.com/127724850/232242436-3e008dbe-f522-4bf1-993b-06681732de36.png)
+![Repair](https://user-images.githubusercontent.com/127724850/232242437-9e974520-86e9-41a2-8c6d-40ed212fe37c.png)
+![Replenish 1 (arrows)](https://user-images.githubusercontent.com/127724850/232242440-a77af449-392d-41eb-be68-4940f87a0fb8.png)
+![Replenish 1](https://user-images.githubusercontent.com/127724850/232242444-3b2b0a79-c0bd-4b06-868b-4a5a9814dd79.png)
+![Replenish 2](https://user-images.githubusercontent.com/127724850/232242448-33aa6d43-9137-4a2c-aa86-f8efe03bccc2.png)
+
 Finalising the staff
 ![Staves Refined](https://user-images.githubusercontent.com/127724850/232209189-b48baa09-71b2-4177-8187-7dd4548d7112.png)
 
