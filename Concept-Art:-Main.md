@@ -43,8 +43,11 @@ Magical Repair Tools
 Traps
 ![Traps](https://user-images.githubusercontent.com/127724850/232209233-0955bc04-95cc-48fb-bdae-8b88002a3a0d.png)
 
+Quick Character Concepts
+![3 quick characters](https://user-images.githubusercontent.com/127724850/232245721-61010bd9-9d45-4c79-868d-d34447295d8f.png)
+
+
 ## What we still need: ##
-Character appearance
 
 More Props
 
