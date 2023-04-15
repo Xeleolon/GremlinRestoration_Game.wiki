@@ -17,7 +17,7 @@ UI & Hands Layout
 
 UI Tool Icons
 
-_ First version _
+_First version_
 
 ![Destroy 1](https://user-images.githubusercontent.com/127724850/232242409-779b54d6-3c4d-46ff-9dcc-21b7af4e5052.png)
 ![Destroy 2](https://user-images.githubusercontent.com/127724850/232242413-93fa88f4-6f84-42ae-ae17-739770e1c74a.png)
