@@ -18,7 +18,7 @@ UI & Hands Layout
 Finalising the staff
 ![Staves Refined](https://user-images.githubusercontent.com/127724850/232209189-b48baa09-71b2-4177-8187-7dd4548d7112.png)
 
-Magical Repair Orbs
+Magical Repair Tools
 ![Magic Repair Orbs](https://user-images.githubusercontent.com/127724850/232209203-7c573a43-bd0b-4a04-91d6-099e07f3a883.png)
 
 Traps
