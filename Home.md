@@ -1,7 +1,7 @@
-Welcome to the DungeonRestoration_Game wiki!
+# Welcome to the DungeonRestoration_Game wiki! #
 
 
-Here were our original basic ideas written in class:
+## Here were our original basic ideas written in class: ##
 
 **Team Name:** Dungeoneers
 
