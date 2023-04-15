@@ -15,14 +15,19 @@ UI & Hands Layout
 ![image (3)](https://user-images.githubusercontent.com/127724850/227870259-969beb4e-c012-48f2-afa3-b6882bc5f0c8.png)
 ![image](https://user-images.githubusercontent.com/127724850/227870263-df2266fa-31ac-476e-b677-a227832cbd92.png)
 
-## What we still need: ##
 Finalising the staff
+![Staves Refined](https://user-images.githubusercontent.com/127724850/232209189-b48baa09-71b2-4177-8187-7dd4548d7112.png)
 
+Magical Repair Orbs
+![Magic Repair Orbs](https://user-images.githubusercontent.com/127724850/232209203-7c573a43-bd0b-4a04-91d6-099e07f3a883.png)
+
+Traps
+![Traps](https://user-images.githubusercontent.com/127724850/232209233-0955bc04-95cc-48fb-bdae-8b88002a3a0d.png)
+
+## What we still need: ##
 Character appearance
 
 More Props
-
-Traps
 
 
 
