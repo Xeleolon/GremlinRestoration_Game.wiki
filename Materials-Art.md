@@ -11,3 +11,14 @@ Stone 1:
 
 Stone 2:
 ![Stone 2](https://user-images.githubusercontent.com/127724850/232209411-c068ab32-43d3-4f6b-b93a-420368db9772.png)
+
+
+## Refined basic materials: ##
+Wood:
+![Seamless Wood](https://user-images.githubusercontent.com/127724850/232227750-3e7dedba-d090-4b6e-91f1-e9030b533ba0.png)
+
+Stone 1:
+![Seamless scattered Bricks](https://user-images.githubusercontent.com/127724850/232227776-f8e07482-99db-4c7e-a2e7-891faadd366f.png)
+
+Stone 2:
+![Seamless Cobblestone](https://user-images.githubusercontent.com/127724850/232227782-9dfcf02e-becc-41d4-a030-defbd4145c59.png)
