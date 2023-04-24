@@ -50,7 +50,7 @@
   2. create a separate file inside specific for essential level items that must be completed called "Essential"
   3. Break down objects into appropriate areas and smaller groups for rooms/sections and name them with PascalCase. 
   
- ## filing objects ##
+ ## Filing objects ##
 > Please keep objects in their specific folder location for new items, scripts belong in their script folder, prefabs inside the prefab, etc
 * if an object has a specific animation or material for its prefab, all those components should be placed inside a folder with the name of the prefab to help sort and locate that components element when assigning objects.
 * if not specific but general use for most object place in standard folders for those componets
