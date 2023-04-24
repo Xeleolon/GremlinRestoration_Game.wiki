@@ -1,12 +1,12 @@
 # Scene Setup #
 ## When setting up a new Scene, ##
-### Scene Type ###
+1. Scene Type 
   > Select the Standard (URP) template, 
-### Remove Unnecessary ###
+2. Remove Unnecessary 
   > Delete the Main Camera
-### Import Essentials ###
+3. Import Essentials
   > Ensure all Components inside the Essential Folder, under Prefabs, are added to your scene Hierarchy.
-### If You Don't Follow ###
+4. If You Don't Follow
   > (Missing Components can lead to errors about missing references and scripts the game is looking for.)
 
 # Scene Organisation #
