@@ -9,16 +9,27 @@
 4. If You Don't Follow
   > (Missing Components can lead to errors about missing references and scripts the game is looking for.)
 
+
+## Naming Conventions ##
+* Prefabs, GameObjects, Scripts, Scenes, Folders, and Empty GameObject should be named with PascalCase. For Example, "WorldObject."
+* Materials, Textures, and Animation should be named with camelCase. For example, "rockMaterial."
+### Scripting ###
+* Classes use PascalCase e.g. "GeneralClass"
+* Methods use PascalCase e.g. "StandardMethod"
+* variable use camelCase e.g. "standardInt" 
+
 # Scene Organisation #
-## Naming Convention ##
-  > All objects in the scene should follow the Pascalcase naming convention. For example, "Wall1" or "KeyChamber"
 ## World Object ##
   > All objects which are static or contain no functions/scripts are world objects,
 
   > This includes Walls, floors, and random environment objects that are aesthetic only. Additional Lighting goes into this group.
+
   1. World Objects must be in a group labeled "World."
+  > Group can be created using empty object/empty parents.
+
   2. Breakdown the world object into smaller groups for sections/rooms
   > Within those section groups, breakdown the world objects into:
+
   3. Wall elements should be grouped into their group; for example, for each (4-sided)room, you should have four wall groups, one for each side of the room.
   4. Floor can sit in section groups if there is only one, but if there are multiple floors, please create a floor group called "Floor"
   5. the Random environment object should be put in a Group called "Aesthetic." 
@@ -30,5 +41,5 @@
   
   > This is for anything supposed to do something in the scene. Excludes LevelManager, Player, Global Volume, and main Lighting for the scene.
   1. Event Object must be in a group labeled "EventObjects."
-  2. BreakDown object into appropriate areas
+  2. Break down objects into appropriate areas
   
