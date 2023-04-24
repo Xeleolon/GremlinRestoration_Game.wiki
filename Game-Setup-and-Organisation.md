@@ -9,6 +9,11 @@
 4. If You Don't Follow
   > (Missing Components can lead to errors about missing references and scripts the game is looking for.)
 
+## Importing materials and GameObjects into Scene ##
+1. before importing, please check where the origin of your object for imports. 
+   > (For most objects, this should be centered and placed at the bottom of the object)
+2. if the objects require scripts or functions, please provide a readme file for how you intend it to work. In partial, where does the player interact with, and what interacts with the player? Or what function is required?
+3. please name correctly, clearly, uniquely, and to naming conventions.
 
 ## Naming Conventions ##
 * Prefabs, GameObjects, Scripts, Scenes, Folders, and Empty GameObject should be named with PascalCase. For Example, "WorldObject."
