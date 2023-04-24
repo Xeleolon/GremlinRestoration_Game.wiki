@@ -37,9 +37,12 @@
   7. Lighting should be grouped in a file named "Lights."
 
 ## Interactables and Event object ##
-  > Any object with a script or function
+> Any object with a script or function
   
-  > This is for anything supposed to do something in the scene. Excludes LevelManager, Player, Global Volume, and main Lighting for the scene.
+> This is for anything supposed to do something in the scene. Excludes LevelManager, Player, Global Volume, and main Lighting for the scene.
   1. Event Object must be in a group labeled "EventObjects."
-  2. Break down objects into appropriate areas
+> Group can be created using empty object/empty parents.
+  2. create a separate file inside specific for essential level items that must be completed called "Essential"
+  3. Break down objects into appropriate areas and smaller groups for rooms/sections and name them with PascalCase. 
+  
   
