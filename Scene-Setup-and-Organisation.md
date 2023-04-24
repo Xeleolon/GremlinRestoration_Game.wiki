@@ -16,14 +16,14 @@
   > All objects which are static or contain no functions/scripts are world objects,
 
   > This includes Walls, floors, and random environment objects that are aesthetic only. Additional Lighting goes into this group.
-  1. World Objects must be in a group labeled "WorldObjects."
+  1. World Objects must be in a group labeled "World."
   2. Breakdown the world object into smaller groups for sections/rooms
   > Within those section groups, breakdown the world objects into:
   3. Wall elements should be grouped into their group; for example, for each (4-sided)room, you should have four wall groups, one for each side of the room.
   4. Floor can sit in section groups if there is only one, but if there are multiple floors, please create a floor group called "Floor"
-  5. the Random environment object should be put in a Group called "AestheticObjects." 
-  6. If heaps are in a group, please break them into smaller groups with appropriate names, following the Pascalcase convention for naming groups. For Example, "GarabagePile1".
-  7. Lighting should be grouped in a file named "Lighting."
+  5. the Random environment object should be put in a Group called "Aesthetic." 
+  6. If heaps are in a group, please break them into smaller groups with appropriate names, following the Pascalcase convention for naming groups. For Example, "Garabage1".
+  7. Lighting should be grouped in a file named "Lights."
 
 ## Interactables and Event object ##
   > Any object with a script or function
