@@ -1,4 +1,5 @@
 Design
+
 The following is an accumulation of design considerations for Dungeon Restoration. It should be noted that this is a work in progress game and thus these concepts are still subject to change.
 
 Objective and Gameplay Cycle:
