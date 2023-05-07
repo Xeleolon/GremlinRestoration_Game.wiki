@@ -31,3 +31,47 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 * Camera Input Lag Period: the period to Wait until resetting the input value. Set this as low as possible without encountering stuttering from the camera
 
 
+# LevelManager
+> Managers the Active Level. Contains Level Manager, Player Chat, and Goal Tracker Scripts
+## Level Manager
+### Menu Systems
+* Next Level: name of the next level or scene (ensure correct spelling)
+* Menu Name: name of the menu scene (ensure correct spelling)
+* Menu Canvas: the canvas object for menu UI elements
+* Victory Canvas: the canvas object for victory UI elements
+* Death Canvas: the death object for death UI elements
+* Current Level: the current level number
+### Player UI System
+* Change Scene: tick for forcing the change of current displayed icons outside of the play
+* Test On Colors: used outside of playing, it changes the current display of icons' state
+> Zero for off, one for repair only on, two for destroy only on, three for replenish only on, and four for all on.
+* On Scale: the scale of the icon when the interaction is active.
+* Off Scale: the scale of the icon when the interaction is not active.
+* Icon: The image for the icon
+* On Color: The color displayed when the interaction is active.
+* Off Color: the color displayed when the interaction is not active.
+
+## Player Chat
+> The active message system gives messages to play.
+* Canvas: game object for chat UI.
+* Chat Text: text object for chat text.
+* Max Time: maximum time for how long a message lasts.
+
+## Goal Tracker
+> The track progress of the object repair state.
+* Check List: Checklist Canvas Object.
+* Label Num Prefab: Label Prefab for checklist with Numbers.
+* Label Check Prefab: Label Prefab for the checklist with a checkbox.
+* Title Position: position of the title text on the checklist.
+* Num of Labels: number of goals able to be shown in the checklist.
+* Labels Offet: offset between each label.
+### Standard Goals
+* Name: just the name of the standard goal.
+* Description: name showed in the checklist.
+* Max Goals: max number of goals.
+
+
+
+
+
+
