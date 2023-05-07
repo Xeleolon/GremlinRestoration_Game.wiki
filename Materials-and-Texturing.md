@@ -1,6 +1,13 @@
-Since this is just the preliminary creation of the game project, the materials aren't going to be the final project.
+## Current guide: ##
 
-# The materials we have so far: #
+**Pixel Resolution for standalone materials:**
+2048 x 2048
+
+**For UV'd textures:**
+Keep mesh faces on UV proportionate to one another.
+
+
+# Materials: #
 
 ## Original basic materials: ##
 Wood:
