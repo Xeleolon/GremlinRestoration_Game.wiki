@@ -17,7 +17,7 @@ _Art Lead_ – Isaiah
 
 _Design Lead_ – Riley
 
-_Test Lead_ – Jack & Isaiah
+_Test Lead_ – Isaiah
 
 
 **Game concept:**
@@ -26,6 +26,8 @@ You are a grouchy old Dungeon Fixer (name pending), who is employed by an evil D
 _NOTE: The story is not set in stone, this was extrapolated from previous talking points and can be edited at a later date._
 
 It will be a 1st person game controlled by mouse + keyboard.
+
+It'll be a low-poly styled dungeon-crawler-esque game.
 
 
 **3 Design Pillars**
@@ -55,7 +57,7 @@ Part-time employed & Uni Student. Enjoys storytelling and simulator games; wants
 
 **Other Bits and Bobs**
 
-Linear tasks / checklist system
+Semi-linear tasklist - if you trigger a trap after fixing it, you'll need to go back and fix it.
 
 Modular Dungeon vs One giga dungeon – We're leaning towards the one giga dungeon with learning along the way.
 
