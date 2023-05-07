@@ -5,6 +5,7 @@
 2048 x 2048
 
 
+
 **For UV'd textures:**
 
 Keep mesh faces on UV proportionate to one another.
