@@ -24,7 +24,37 @@ Interactables have 4 Classes;
 Achieve Goal
    * Goal: if a nonstandard goal, describe the goal here. Keep it short.
    * Ticket: public variable to check if the object received a ticket from the goal tracker. A negative number means it isn't using a goal.
-   * Type: interaction type. No goal will be made if set to 0 and no goal is set.
+   * Type: interaction type. No goal will be made if set to 0, and no goal is set.
+## Types
+### Repair Interact
+### Destory Interact
+### Replenish Interact
+### Button Plate
+### Door Key
+### Door Lock
+### On Collision
+### ToggleOnOff
+
+# Activables
+> Activables are objects that require interactable to ask them to do something to be used, 
+## Types
+### Activable Activatable
+> Upon being Interacted, should the object toggle another object's active state
+* Turn On Off: the object that has its active state changed.
+* Turn off Self: should the gameObject turn itself off upon activating?
+### Damage Player
+> When activated, kill the player.
+* Death Wait: how long should it wait before trying to kill the player? If deactivated will stop trying to kill the player
+* Kill Message: the message sent to player chat. Upon killing the player.
+### Destory On Activate
+> Destroy the gameObject it part of when activated
+### Finish Level
+> Upon being activated, calls the level manager to finish the level.
+### Spike Trap
+> shoots an object forward.
+* Distance: how far will the object move forward?
+* Speed: how fast will it move forward?
+* Spike: Object being moved forward.
 
 
 
