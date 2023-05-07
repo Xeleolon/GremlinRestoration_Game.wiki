@@ -1,5 +1,5 @@
 # Interactables #
-## 4 Class of Interactable##
+## 4 Class of Interactable
 
 ### Neutral (Variable = 0) ### 
 if interaction with an object doesn't matter what interaction state the player uses, the interaction will occur.
@@ -19,8 +19,8 @@ Only when the player is in an interaction state of Three can they interact with 
    * Find Your Interactable Scripts (Assets/Scripts/Interactables)
    * Add your Interactable Script to your new GameObject
    * Insure Your GameObject has A Collider and it is NOT A TRIGGER
-   * Play with setting of your new Interactables
+   * Play with the setting of your new Interactables
 ### Radius ###
-Radius is the scale of the Interactables interact range which the player can Interact with by Key press
+Radius is the scale of the Interactables interact range which the player can interact with by Keypress
 ### Trap Object ###
-If Upon Interact an activatables is supposed to activate link the object with the activatable which is sussoposed to actiave
+If Upon Interact, an activatable is supposed to activate and link the object with the activatable, which is supposed to active
