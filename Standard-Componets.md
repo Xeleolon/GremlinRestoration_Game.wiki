@@ -70,6 +70,17 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 * Description: name showed in the checklist.
 * Max Goals: max number of goals.
 
+# Menu Manager
+* Level: all the names of the level that can be played. (ensure correct spelling)
+* Test Scene: name of the test scene. (ensure correct spelling)
+* Test Scene Lock: a check if the test is locked from being accessed by the player.
+* Level Text: Text object for the current level name.
+* Code Text: a text object for cheat code text. (not working at the moment)
+
+
+# Check Points
+> Uses the prefab already built inside the prefab folder for checkpoints. Relies on the player passing through, destroy itself once used, and updates the player's respawn position.
+* Update Players Size: Simple check to update the player size for the player object.
 
 
 
