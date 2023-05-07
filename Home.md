@@ -20,14 +20,18 @@ _Design Lead_ – Riley
 _Test Lead_ – Isaiah
 
 
-## **Game concept:** ##
-You are a grouchy old Dungeon Fixer (name pending), who is employed by an evil Dungeon Master to fix, restock and otherwise ready up a dungeon after adventurers had come through and wrecked the place. Your job includes: Getting rid of bodies, restocking arrow traps, cleaning out spike traps, fixing broken structures, relighting torches, snuffing out torches, replacing broken crates and barrels and many more things. As you move around, occasionally needing to traverse the dangerous hallways yourself, you might just be able to paint a picture for what happened to the adventuring party. A splatter of blood here, an arm there, a crater in the floor.
+## **Game Setting:** ##
+You are a grouchy Dungeon Fixer, who is employed by an evil Dungeon Master to fix, restock and otherwise ready up a dungeon after adventurers had come through and wrecked the place. Traps have been sprung, bodies have littered the gauntlets of the dungeon and now it is up to you to get things working as intended before the next group of hapless fools comes to plunder and raid your Master’s lair. 
 
-_NOTE: The story is not set in stone, this was extrapolated from previous talking points and can be edited at a later date._
+Armed with a magical staff to replenish any exhausted traps, you will find gas and fire refilling while arrows and spear are conjured back into their rearming device, to be used with your repair hammer that will easily hammer out any broken trap that needs such treatment. A broken saw blade unable to return to its hiding place or a bent axe that needs to be whacked back into place are perfect targets for your repair hammer. The final tool in your arsenal is a mallet for destruction, hammering any broken debris such as a collapsed wall or shattered pillar in-order for the dungeon to be back in-working order.
 
-It will be a 1st person game controlled by mouse + keyboard.
+Once all tasks have been completed, the hidden access way will be opened up. The adventurers are forced to run the gauntlet but you have the ability to open the hidden doors that are required for your job, cleaning out spike pits will be far easier if you aren’t in danger of throwing yourself in.
 
-It'll be a low-poly styled dungeon-crawler-esque game.
+Keep your wits about you, these traps are unable to tell friend from foe. Carelessness might just have you join the failed adventurers, there is always a new minion ready to be shoved in and finish where you failed.
+
+This is a 1st person game with a mouse + keyboard controls. 3 forms of interaction which can be accessed via mouse wheel or the 1, 2, 3 keyboard prompts. Interaction in the game will be done with tools or a contextual button, used for moving around the environment. 
+
+Low-poly style with influence from games such as Overlord, Deeprock Galactic, Viscera CleanUp. 
 
 
 ## **3 Design Pillars** ##
