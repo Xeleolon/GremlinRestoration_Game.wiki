@@ -4,7 +4,7 @@
 
 2048 x 2048
 
-
+‎ 
 
 **For UV'd textures:**
 
