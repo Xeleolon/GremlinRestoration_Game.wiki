@@ -15,7 +15,11 @@
 
 **Updates to sign:**
 
-There were some noticed issues with flow of the last sentence, so the description was updated. The new ending goes as follows:
+There were some noticed issues with flow of the last sentence, so the description was updated. For context, this is the old version:
+
+> "Of course, some traps are still in their active states, so you need to be careful of that, while others can break even after resetting them."
+
+The new ending goes as follows:
 
 > "Of course, some traps are still in their active states, so you must be careful. Others, however, can still break after being reset."
 
