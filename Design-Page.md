@@ -31,12 +31,12 @@ Doors and Keys - The player may find themselves face to face with a door during 
 
 Modular Dungeon Tile-set:
 
-the modular tile set used to create our level is built upon the following measurements in Maya. All numbers are in Metres
+The modular tile set used to create our level is built upon the following measurements in Maya. All numbers are in Metres
 
 the tiles are arranged on a grid of 1.5x1.5 and a height of 2.5. Walls do not sit directly on this boundary to avoid clipping planes of parallel rooms/corridors.
 Some tiles are merged together for ease of construction of longer or larger rooms/corridors. We are considering also giving these larger/longer tiles a unique design to make them further distinct from the standard tiles. In particular this is in consideration for stair cases. 
 
-the following is a list of our current tile variants found in our first level.
+The following is a list of our current tile variants found in our first level.
 
 RoomFloor - RoomWall - RoomCorner - RoomDoor - RoomDoorLeft - RoomDoorRight
 
@@ -46,6 +46,6 @@ PitWall - PitWallTopL - PitWallTopR - PitShortCorner - PitWallDoor
 
 StairTunnel - LongStairTunnel - WideLongStairTunnel
 
-There are of course plans to include further variety within this tile-set (staircase alternatives and alternate room appearances). While not currently implemented there are plans for having traps merged into this system. Such that placing a trap in a level is as simple as replacing one or more of the standard level tiles.
+There are of course plans to include further variety within this tile-set (staircase alternatives and alternate room appearances). While not currently implemented there are plans for having traps merged into this system. Such that, placing a trap in a level is as simple as replacing one or more of the standard level tiles.
 
 
