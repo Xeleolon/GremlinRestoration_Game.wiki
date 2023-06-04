@@ -38,28 +38,13 @@ Some tiles are merged together for ease of construction of longer or larger room
 
 the following is a list of our current tile variants found in our first level.
 
-RoomFloor
-RoomWall
-RoomCorner
-RoomDoor
-RoomDoorLeft
-RoomDoorRight
+RoomFloor - RoomWall - RoomCorner - RoomDoor - RoomDoorLeft - RoomDoorRight
 
-ITunnel
-LTunnel
-TTunnel
-LongTunnel
-TunnelEnd
+ITunnel - LTunnel - TTunnel - LongTunnel - TunnelEnd
 
-PitWall
-PitWallTopL
-PitWallTopR
-PitShortCorner
-PitWallDoor
+PitWall - PitWallTopL - PitWallTopR - PitShortCorner - PitWallDoor
 
-StairTunnel
-LongStairTunnel
-WideLongStairTunnel
+StairTunnel - LongStairTunnel - WideLongStairTunnel
 
 There are of course plans to include further variety within this tile-set (staircase alternatives and alternate room appearances). While not currently implemented there are plans for having traps merged into this system. Such that placing a trap in a level is as simple as replacing one or more of the standard level tiles.
 
