@@ -13,5 +13,5 @@ Key for Design
 > Insert Designs here
 3. An Adventure has been through, and has left the dungeon a complete wreck requiring major repairs; You Have Been Tasked!
 > Insert Designs here
-4. An Adventure has been through,
+4. Remove the rubbish (having trouble giving this one an interesting promt like the other two)
 > Insert Designs here
