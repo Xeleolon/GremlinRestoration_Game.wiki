@@ -59,10 +59,14 @@ Likes playing games such as Borderlands, Viscera Clean up, Houseflipper and some
 Part-time employed & Uni Student. Enjoys storytelling and simulator games; wants to control his own pace in games.
 
 
-## **Other Bits and Bobs** ##
+## New Semester Update ##
 
-Semi-linear tasklist - if you trigger a trap after fixing it, you'll need to go back and fix it.
+Gremlins, the current name for the player character
 
-Modular Dungeon vs One giga dungeon – We're leaning towards the one giga dungeon with learning along the way.
+Introducing an Inventory system for repair, fix, and destroy functions.
+wandering npc.
+step ladder (test).
+3rd person (test).
+Sounds.
 
 Make sure it's fun!
