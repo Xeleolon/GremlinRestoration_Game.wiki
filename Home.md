@@ -1,4 +1,4 @@
-# Welcome to the DungeonRestoration_Game wiki! #
+# Welcome to the Gremlin Restoration wiki! #
 
 
 ## Here were our original basic ideas written in class: ##
