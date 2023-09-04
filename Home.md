@@ -5,7 +5,7 @@
 
 **Team Name:** Dungeoneers
 
-**Team Members:** Riley Williams, Jack Mercer, Nathan Cattell, Isaiah Zimmermann
+**Team Members:** Riley Williams, Nathan Cattell, Isaiah Zimmermann, Kiyo
 
 **Team Roles:**
 
