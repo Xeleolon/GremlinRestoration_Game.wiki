@@ -9,13 +9,15 @@
 
 **Team Roles:**
 
-_Producer_ – Jack
+_Producer_ – Nathan
 
 _Tech Lead_ – Nathan
 
-_Art Lead_ – Isaiah
+_Art Lead_ – Kiyo
 
 _Design Lead_ – Riley
+
+_Marketing Lead_ - Riley
 
 _Test Lead_ – Isaiah
 
