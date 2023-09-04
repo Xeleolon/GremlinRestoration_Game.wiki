@@ -25,30 +25,18 @@
 
 # Scene Organisation #
 ## World Object ##
-  > All objects which are static or contain no functions/scripts are world objects,
+  > All objects are world objects
 
-  > This includes Walls, floors, and random environment objects that are aesthetic only. Additional Lighting goes into this group.
 
   1. World Objects must be in a group labeled "World."
   > Group can be created using empty object/empty parents.
 
-  2. Breakdown the world object into smaller groups for sections/rooms
-  > Within those section groups, breakdown the world objects into:
+  2. each small area, room, level, path should be made into it own group and everything part of that group assigned to it, object like door which belong to two groups should be put into the group that makes the most sense for that door.
 
-  3. Wall elements should be grouped into their group; for example, for each (4-sided)room, you should have four wall groups, one for each side of the room.
-  4. Floor can sit in section groups if there is only one, but if there are multiple floors, please create a floor group called "Floor"
-  5. the Random environment object should be put in a Group called "Aesthetic." 
-  6. If heaps are in a group, please break them into smaller groups with appropriate names, following the Pascalcase convention for naming groups. For Example, "Garabage1".
-  7. Lighting should be grouped in a file named "Lights."
+3. break the big groups up into small groups of floor, walls, decoration, tasks, ect. this is to help organise the files please use the first four file names listed first before adding extra groups names. 
 
-## Interactables and Event object ##
-> Any object with a script or function
-  
-> This is for anything supposed to do something in the scene. Excludes LevelManager, Player, Global Volume, and main Lighting for the scene.
-  1. Event Object must be in a group labeled "EventObjects."
-> Group can be created using empty object/empty parents.
-  2. create a separate file inside specific for essential level items that must be completed called "Essential"
-  3. Break down objects into appropriate areas and smaller groups for rooms/sections and name them with PascalCase. 
+4. the tasks group take any data with tasks designed to be completed in that area.
+
   
  ## Filing objects ##
 > Please keep objects in their specific folder location for new items, scripts belong in their script folder, prefabs inside the prefab, etc
