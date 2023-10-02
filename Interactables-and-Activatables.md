@@ -1,10 +1,10 @@
 > Interactables and Activatables are the basic script components for all objects interacting with or activating.
 # Interactables 
 Interactables have 4 Classes;
-   * Neutral (Variable = 0): if interaction with an object doesn't matter what interaction state the player uses, the interaction will occur. No Input Required
+   * Neutral (Variable = 0): if interaction with an object doesn't matter what interaction state the player uses, the interaction will occur. No Input Required. Replenish is now classed as a neutral interaction.
    * Repair (Variable = 1): Only when the player is in an interaction state of one can they interact with this object. Button Input; Keyboard (1)
    * Destroy (Variable = 2): Only when the player is in an interaction state of Two can they interact with this object. Button Input; Keyboard (2)
-   * Restock (Variable = 3): Only when the player is in an interaction state of Three can they interact with this object. Button Input; Keyboard (3)
+ 
 
 
 ## Creating an Interactable ##
