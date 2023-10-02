@@ -5,8 +5,8 @@ Space
 # Sprint #
 Shift
 # Interact #
-Left click
-# Open Task List #
-Tab
+Left click/right click
 # Change Tool #
-1, 2 & 3 _**or**_ Scroll Wheel
+1 (repair), 2 (destroy) _**or**_ Scroll Wheel
+# replenish popup #
+drag items from inventory collection to slot in the middle and drop item into it.
