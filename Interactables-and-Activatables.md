@@ -31,12 +31,27 @@ Interactables have 4 Classes;
    * **Activate Trigger Name:** _the animation trigger for start mode is useful if an object has two start animation modes if can have (Ensure Correct Spelling)_
    * **Correct Object:** _set the object that shell appears after interaction (not all interactable use this type)._
 ## Types
+
 ### Repair Interact
   > The Standard Repair Interact Object
-   * FixedObject: the object being set active when interacting with
+   * **FixedObject:** _the object being set active when interacting with_
+   * **Remove Model:** _Set true if the model with the interactable is removed on interaction_
+   * **Destroy Mode:** _set true if on being removed instead of being deactivated the model is destroyed, this will also determine if the fixed object is being set to activate or being spawned in as well.
+   * **Spawn Offset:** _If destroy mode is on then the fixed object will spawn into the object position with this offset_
+   * **Spawn Rotation:** _if Destroy mode is on then the fixed object will spawn with a rotation matching this set rotation unless Use parent rotation is set true;
+   * **Is Parent Rotation:** _ if Destroy mode is on then this bool is set if the object uses spawn rotation and spawn generally in the hierarchy or if the object spawn under the parent of the interactable.
+   * **Required Item:** _place the item required for the repair to occur_
+   * **Hold Interact for:** _how long you have to hold the interact button to get the repair to occur._
+   * **Failed Message:** _What is the placement for the failed interaction message given to the player leave 0 if no message_
+   * **Token Offset:** _token spawn offset from interactable position._
+   * **Debug Token Position:** _set true to see the debug drawing for the spawn location(green) and destiantion(blue) for the token._
+   * **Token Destination:** _Destination offset of token from the interactable position.
+
+
 ### Destory Interact
   > The Standard Destroy Interact object
    * Destroy Delay: How long before the object is destroyed after interactions.
+
 ### Replenish Interact
   > The Standard Replenish Interact
    * Slider Prefab: the prefab slider for this object. Find it in Prefab_GameComoponets_ReplenishPrefab
@@ -44,18 +59,22 @@ Interactables have 4 Classes;
    * Fill Speed: the speed at which the slider fills
    * Gradient: the color of the slider
    * speed: the speed at which the slider follows the players
+
 ### Button Plate
   > A simple pressure plate can be used on the floor or wall.  
 The pressure plate must have a RigidBody setup with gravity off. Constraints turned on for any axis the object isn't supposed to move in. Rotation completed frozen. Use drag with RigidBody to reduce how fast the object can go down when an object is on it.
    * Pressure Distance: how far from the start can the pressure plate go before activating
    * Return Speed: how fast does the pressure plate come up back?
+
 ### Door Lock
   > Basic door script
    * Key: does this door have its key? Set True if the door doesn't require a key.
    * Key name: the name of the key. if there is no key, leave this blank
+
 ### Door Key
   > the key script for any locked doors.
    * Door: the door with the door lock script that this key opens
+
 ### On Collision
   > The standard script for cooling activatables when a through collisions
    * Check Tag: if a specific object, put the tag that should be checked here.
@@ -63,6 +82,7 @@ The pressure plate must have a RigidBody setup with gravity off. Constraints tur
 Activate;
    * Enter/Stay/Exit: the three types of collisions set true for each type you need to check.
    * On Enter/Stay/Exit: for the three types of collisions. Set true if you want it to activate when that collision is detected. otherwise set it to false if you want it to deactivate.
+
 ### ToggleOnOff
   > On interacting, toggle a specific object to turn off 
    * toggle Object: the game object being turned off
