@@ -36,7 +36,7 @@ Interactables have 4 Classes;
   > The Standard Repair Interact Object
    * **FixedObject:** _the object being set active when interacting with_
    * **Remove Model:** _Set true if the model with the interactable is removed on interaction_
-   * **Destroy Mode:** _set true if on being removed instead of being deactivated the model is destroyed, this will also determine if the fixed object is being set to activate or being spawned in as well.
+   * **Destroy Mode:** _set true if on being removed instead of being deactivated the model is destroyed, this will also determine if the fixed object is being set to activate or being spawned in as well._
    * **Spawn Offset:** _If destroy mode is on then the fixed object will spawn into the object position with this offset_
    * **Spawn Rotation:** _if Destroy mode is on then the fixed object will spawn with a rotation matching this set rotation unless Use parent rotation is set true;
    * **Is Parent Rotation:** _ if Destroy mode is on then this bool is set if the object uses spawn rotation and spawn generally in the hierarchy or if the object spawn under the parent of the interactable.
@@ -50,7 +50,12 @@ Interactables have 4 Classes;
 
 ### Destory Interact
   > The Standard Destroy Interact object
-   * Destroy Delay: How long before the object is destroyed after interactions.
+   * **Destroy Delay:** _How long before the object is destroyed after interactions._
+   * **Item Pickup:** _the item collected on successful destruction_
+   * **No Destroy:** _set true if the object is to be only deactivated rather than destroyed from the scene._
+   * **Broken Varaint:** _the gameObject that is set active on successful completion of destruction._
+   * **Use Parent:** _set true if the object being destroyed is the parent_
+
 
 ### Replenish Interact
   > The Standard Replenish Interact
