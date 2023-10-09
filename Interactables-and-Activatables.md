@@ -16,20 +16,20 @@ Interactables have 4 Classes;
    * Play with the setting of your new Interactables
 
 ## Interactable Base ##
-   * Radius: the scale of the Interactables interact range with which the player can interact.
-   * Off Set: the offset from the object's center, the interaction radius exists.
-   * Activatable: If Upon Interact, an activatable is supposed to activate and link the object with the activatable, which is supposed to be active.
-   * On Activate: Only usable for the core interactable script, used to set what state of activatable occurs upon interaction on the base interactable.
-   * Second Interaction: if interacted = true then instead of interacting with this script it will bypass it to interact with the game object assigned here instead. useful if you want a different event to occur at the finishing of the interaction.
-   * Task For Door: Assign a door object here if this script must be completed before the door open, warning if script isn't activate during start this will be missed so need to make sure the object awaking the script also has the door set as well.
-   * Partical Spawn Offset: the position from the origin of the game that particles spawn;
-   * Debug Partical Position: if on shows the location of the particle spawn use with above offset to set the particle spawn.
-   * Partical Prefab: set the particle prefab that spawn on successful use here (Standard three interactable auto summon correct particle from the level manager).
-   * Partical Dub Prefab: set the particle prefab that spawns if an unsuccess interaction occurs. (Standard three interactable auto summon correct particle from the level)
-   * Animator: set the object with the animator that plays on interact here (useful if the object playing an animation is not the same as the interactable script)
-   * Animation Start Open: set this as true if the object with animation has two start modes and you want it to be open/true.
-   * Activate Trigger Name: the animation trigger for start mode is useful if an object has two start animation modes if can have (Ensure Correct Spelling)
-   * Correct Object: set the object that shell appears after interaction (not all interactable use this type).
+   * **Radius:** _the scale of the Interactables interact range with which the player can interact._
+   * **Off Set:** _the offset from the object's center, the interaction radius exists._
+   * **Activatable:** _If Upon Interact, an activatable is supposed to activate and link the object with the activatable, which is supposed to be active._
+   * **On Activate:** _Only usable for the core interactable script, used to set what state of activatable occurs upon interaction on the base interactable._
+   * **Second Interaction:** _If interacted = true then instead of interacting with this script it will bypass it to interact with the game object assigned here instead. useful if you want a different event to occur at the finishing of the interaction._
+   * **Task For Door:** _Assign a door object here if this script must be completed before the door open, warning if script isn't activate during start this will be missed so need to make sure the object awaking the script also has the door set as well._
+   * **Partical Spawn Offset:** _the position from the origin of the game that particles spawn;_
+   * **Debug Partical Position:** _if on shows the location of the particle spawn use with above offset to set the particle spawn._
+   * **Partical Prefab:** _set the particle prefab that spawn on successful use here (Standard three interactable auto summon correct particle from the level manager)._
+   * **Partical Dub Prefab:** _set the particle prefab that spawns if an unsuccess interaction occurs. (Standard three interactable auto summon correct particle from the level)_
+   * **Animator:** _set the object with the animator that plays on interact here (useful if the object playing an animation is not the same as the interactable script)_
+   * **Animation Start Open:** _set this as true if the object with animation has two start modes and you want it to be open/true._
+   * **Activate Trigger Name:** _the animation trigger for start mode is useful if an object has two start animation modes if can have (Ensure Correct Spelling)_
+   * **Correct Object:** _set the object that shell appears after interaction (not all interactable use this type)._
 ## Types
 ### Repair Interact
   > The Standard Repair Interact Object
