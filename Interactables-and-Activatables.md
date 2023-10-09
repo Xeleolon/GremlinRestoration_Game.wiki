@@ -4,6 +4,7 @@ Interactables have 4 Classes;
    * Neutral (Variable = 0): if interaction with an object doesn't matter what interaction state the player uses, the interaction will occur. No Input Required. Replenish is now classed as a neutral interaction.
    * Repair (Variable = 1): Only when the player is in an interaction state of one can they interact with this object. Button Input; Keyboard (1)
    * Destroy (Variable = 2): Only when the player is in an interaction state of Two can they interact with this object. Button Input; Keyboard (2)
+   * Spawn Bombs (Variable = 3): When the player is in interaction state of 3 will spawn a bomb
  
 
 
@@ -17,14 +18,18 @@ Interactables have 4 Classes;
 ## Interactable Base ##
    * Radius: the scale of the Interactables interact range with which the player can interact.
    * Off Set: the offset from the object's center, the interaction radius exists.
-   * Trap Object: If Upon Interact, an activatable is supposed to activate and link the object with the activatable, which is supposed to be active.
-   * Interaction State: leave alone. A bypass from the interaction core to its scripts is built from it.
-   * Interacted: check if the object has been interacted with.
-   * Activate Animation: if, upon interacting, the object has an animation to play, put the name of the animation being played here. (Ensure Correct Spelling)
-Achieve Goal
-   * Goal: if a nonstandard goal, describe the goal here. Keep it short.
-   * Ticket: public variable to check if the object received a ticket from the goal tracker. A negative number means it isn't using a goal.
-   * Type: interaction type. No goal will be made if set to 0, and no goal is set.
+   * Activatable: If Upon Interact, an activatable is supposed to activate and link the object with the activatable, which is supposed to be active.
+   * On Activate: Only usable for the core interactable script, used to set what state of activatable occurs upon interaction on the base interactable.
+   * Second Interaction: if interacted = true then instead of interacting with this script it will bypass it to interact with the game object assigned here instead. useful if you want a different event to occur at the finishing of the interaction.
+   * Task For Door: Assign a door object here if this script must be completed before the door open, warning if script isn't activate during start this will be missed so need to make sure the object awaking the script also has the door set as well.
+   * Partical Spawn Offset: the position from the origin of the game that particles spawn;
+   * Debug Partical Position: if on shows the location of the particle spawn use with above offset to set the particle spawn.
+   * Partical Prefab: set the particle prefab that spawn on successful use here (Standard three interactable auto summon correct particle from the level manager).
+   * Partical Dub Prefab: set the particle prefab that spawns if an unsuccess interaction occurs. (Standard three interactable auto summon correct particle from the level)
+   * Animator: set the object with the animator that plays on interact here (useful if the object playing an animation is not the same as the interactable script)
+   * Animation Start Open: set this as true if the object with animation has two start modes and you want it to be open/true.
+   * Activate Trigger Name: the animation trigger for start mode is useful if an object has two start animation modes if can have (Ensure Correct Spelling)
+   * Correct Object: set the object that shell appears after interaction (not all interactable use this type).
 ## Types
 ### Repair Interact
   > The Standard Repair Interact Object
