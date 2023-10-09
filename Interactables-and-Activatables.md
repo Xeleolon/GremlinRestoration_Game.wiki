@@ -59,41 +59,55 @@ Interactables have 4 Classes;
 
 ### Replenish Interact
   > The Standard Replenish Interact
-   * Slider Prefab: the prefab slider for this object. Find it in Prefab_GameComoponets_ReplenishPrefab
-   * Max Value: the max value for the slider
-   * Fill Speed: the speed at which the slider fills
-   * Gradient: the color of the slider
-   * speed: the speed at which the slider follows the players
+   * **Required Item:** _The item that needs replenishing (must be filled in)_
+   * **Monster Request:** _Set true if this a monster request replenish, leave false if just standard replenish with the inventory._
+   * **Failed Message:** _Place the ticket number for message displayed on failed, leave 0 if no message.
+   * **Refill Object:** _place the object set active on successful refill_
+   * **Hide Object:** _place the object that is hidden on successful refill_
+   * **Animation Name:** _animation name played on successful refill_
 
 ### Button Plate
   > A simple pressure plate can be used on the floor or wall.  
 The pressure plate must have a RigidBody setup with gravity off. Constraints turned on for any axis the object isn't supposed to move in. Rotation completed frozen. Use drag with RigidBody to reduce how fast the object can go down when an object is on it.
-   * Pressure Distance: how far from the start can the pressure plate go before activating
-   * Return Speed: how fast does the pressure plate come up back?
+   * **Pressure Distance:** _how far from the start can the pressure plate go before activating_
+   * **Return Speed:** _how fast does the pressure plate come up back?_
+   * **Disable Jump:** _set true if pressure plate should force on ground = false_
 
-### Door Lock
-  > Basic door script
-   * Key: does this door have its key? Set True if the door doesn't require a key.
-   * Key name: the name of the key. if there is no key, leave this blank
+### Door Controller
+  > The Script in charge of doors, from open to closing, locks, and waiting for tasks the door controller controls.
+The door controller will need animation for closing, opening, closed and open to work properly
+   * **Door Open:** _is the door open on start_
+   * **Activate On Interact:** _Does the door respond to the interaction of the player or does it have another function wich or lever which can open the door?_
+   * **Require Key:** _Place the key item here for what type of key is required, place the master key to jam the door locked or leave null if no key is required.
+   * **Messages:** (Task Not Completed, Unlocked, Locked) _ticket number for message being displayed for each instance leave 0 if no message to be displayed_
+   * **Animation:** (Closing, Opening) _animation name for the colleration door transition states. make sure door has these otherwise the door won't open and close._
 
-### Door Key
-  > the key script for any locked doors.
-   * Door: the door with the door lock script that this key opens
-
-### On Collision
-  > The standard script for cooling activatables when a through collisions
-   * Check Tag: if a specific object, put the tag that should be checked here.
-   * trigger: is the collision a trigger
-Activate;
-   * Enter/Stay/Exit: the three types of collisions set true for each type you need to check.
-   * On Enter/Stay/Exit: for the three types of collisions. Set true if you want it to activate when that collision is detected. otherwise set it to false if you want it to deactivate.
+### PickUp
+  > basic script focussed on simply picking up an object
+   * **Item:** _The item being given by the pickup script_
+   * **RePickUp:** _can you pick up more than one time_
+   * **delay Next Pick Up:** _how long before you can next pickup, must have repickup selected._
+   * **Animation Name:** _Name of the animation being played upon interaction_
+   * **remove Object:** _object being hidden when no item can be picked up, leave empty if no object needs to be hidden_
+   * **replace Object:** _what object is be shown when no item can be picked up, leave empty if no object to show._
 
 ### ToggleOnOff
   > On interacting, toggle a specific object to turn off 
-   * toggle Object: the game object being turned off
-   * Toggle On: can the object be turned on
-   * Toggle Off: can the object be turned off
-   * Message: the message played once the player interacts
+   * **toggle Object:** _the game object being turned off_
+   * **Toggle On:** _can the object be turned on_
+   * **Toggle Off:** _can the object be turned off_
+   * **Message:** _the message played once the player interacts_
+
+## Non-Interactable, Interactions
+### On Collision
+  > The standard script for cooling activatable when a through collisions
+   * **Check Tag:** _if a specific object, put the tag that should be checked here._
+   * **trigger:** _is the collision a trigger_
+Activate;
+   * **Enter/Stay/Exit:** _the three types of collisions set true for each type you need to check._
+   * **On Enter/Stay/Exit:** _for the three types of collisions. Set true if you want it to activate when that collision is detected. otherwise set it to false if you want it to deactivate._
+   * **Activatable:** _gameObject with the activatable script attached._
+   * **Assign Itself:** _tick this if you want activatable to be the same game object that the script is attached to and it place the object into activatable.
 
 # Activables
  > Activables are objects that require interactable to ask them to do something to be used, 
@@ -102,6 +116,8 @@ Activate;
  > Upon being Interacted, should the object toggle another object's active state
    * Turn On Off: the object that has its active state changed.
    * Turn off Self: should the gameObject turn itself off upon activating?
+### Climbing Surface
+  >Attached to a surface that is climbing need to add a Onclossion with a collider set up with trigger to work, the climbable area will be inside that collider.
 ### Damage Player
  > When activated, kill the player.
    * Death Wait: how long should it wait before trying to kill the player? If deactivated will stop trying to kill the player
@@ -115,6 +131,11 @@ Activate;
    * Distance: how far will the object move forward?
    * Speed: how fast will it move forward?
    * Spike: Object being moved forward.
+### Water Fill
+ > raise body of water on activating and lowers a body of water on deactivation
+  * **WaterHeight:** _the value of how low or high the water can be changed set value as difference, x for down (no negative value) or y for up
+  * **fill Speed:** _rate at which the water lowers or rises.
+  * **Fill:** _is the body current set filled or unfilled._
 
 
 
