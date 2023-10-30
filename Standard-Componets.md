@@ -48,44 +48,57 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 * Animation: the animation's name that plays when the wand interacts; ensure correct spelling.
 
 # LevelManager
-> Managers the Active Level. Contains Level Manager, Player Chat, and Goal Tracker Scripts
+> Managers the Active Level. Contains Level Manager, Dialogue Manager, and Inventory Scripts
+> All menus within the game are held by this object, particularly the Title menu for the level.
 ## Level Manager
-### Menu Systems
-* Next Level: name of the next level or scene (ensure correct spelling)
-* Menu Name: name of the menu scene (ensure correct spelling)
+> This script controls the level when in play with its main rule to function as the UI controller and display
+*  Freeze: freeze the entire game from being able to be played
+### Menu Canvas
 * Menu Canvas: the canvas object for menu UI elements
 * Victory Canvas: the canvas object for victory UI elements
 * Death Canvas: the death object for death UI elements
-* Current Level: the current level number
+* Replenish Canvas: the canvas object for Replenish UI elements
+* Inventory Canvas: the canvas object for Inventory UI elements
+* Mob Items: List all four items used when replenishing via mob replenish rather than using the inventory.
+* Drabable Item: List all four inventory slots that are draggable for the replenishment UI system.
+* Title canvas: the canvas object for Title UI elements
+* Title Text: the text object housing the title text, to alter this text between levels change in the level data.
 ### Player UI System
 * Change Scene: tick for forcing the change of current displayed icons outside of the play
 * Test On Colors: used outside of playing, it changes the current display of icons' state
-> Zero for off, one for repair only on, two for destroy only on, three for replenish only on, and four for all on.
+> Zero for off, one for repair only on, two for destroy only on, three for bombspawn only on, and four for all on.
 * On Scale: the scale of the icon when the interaction is active.
 * Off Scale: the scale of the icon when the interaction is not active.
 * Icon: The image for the icon
 * On Color: The color displayed when the interaction is active.
 * Off Color: the color displayed when the interaction is not active.
 
-## Player Chat
-> The active message system gives messages to play.
-* Canvas: game object for chat UI.
-* Chat Text: text object for chat text.
-* Max Time: maximum time for how long a message lasts.
+## Dialogue Manager
+> The script controls the dialogue box and displays text when requested.
+* Name Text: the text for the name of the dialogue being called
+* Dialogue Text: the text line for the dialogue text to be displayed
+* Dialogue Box: parent containing the dialogue box
+* Animator: the animator on the dialogue box
+* Freeze: Freeze the dialogue box in its current state, stopping it from appearing or disappearing.
+### Dialogue Trigger
+* On Start: does the first dialogue get displayed on the game start?
+* Dialogues: This is a container that houses the text that is displayed when a dialogue is called. To assign a dialogue to an object, count down the list to your desired dialogue _(note you need to count this first one as zero)_ each dialogue has a name, time and sentences, and name for who is given the piece of dialogue, time how long a sentence is displayed for, sentences can have multiple sentences which is be displayed after the time has rang out you can also have one sentence.
 
-## Goal Tracker
-> The track progress of the object repair state.
-* Check List: Checklist Canvas Object.
-* Label Num Prefab: Label Prefab for checklist with Numbers.
-* Label Check Prefab: Label Prefab for the checklist with a checkbox.
-* Title Position: position of the title text on the checklist.
-* Num of Labels: number of goals able to be shown in the checklist.
-* Labels Offet: offset between each label.
-### Standard Goals
-* Name: just the name of the standard goal.
-* Description: name showed in the checklist.
-* Max Goals: max number of goals.
+## Inventory
+> Controls the player inventory and tracks the current items inside the inventory
+* Key: put the key item in this spot to make sure that it also matches. Assign key num in level data
+* Bomb: put the bomb item in this spot to get the bomb to work
+* Num Bombs: sets how many bombs the players get on start.
+* Max Bombs: how many bombs can the player have? Note you also need to change the min value of the slider to the same number but negative. You can find the slider under LevelManager/PlayerCanvas/Icons/BombUI/BombIcon
+* infinite Item: is infinity on.
+* Items Parents: the parent container, all the inventor slots
+* key slot: the key inventory slot.
 
+## Player Input
+>_**!!!!!!DO NOT TOUCH THIS IS FOR THE NEW INPUT CONTROL SYSTEM IN UNITY!!!!!! DO NOT TOUCH IT WITHOUT CHECKING WITH THE TECH LEAD**_ NATHAN _**!!!!!!**_
+
+# Game Manager
+# Level Data
 # Menu Manager
 * Level: all the names of the level that can be played. (ensure correct spelling)
 * Test Scene: name of the test scene. (ensure correct spelling)
