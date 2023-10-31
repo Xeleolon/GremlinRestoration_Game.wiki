@@ -96,9 +96,18 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 
 ## Player Input
 >_**!!!!!!DO NOT TOUCH THIS IS FOR THE NEW INPUT CONTROL SYSTEM IN UNITY!!!!!! DO NOT TOUCH IT WITHOUT CHECKING WITH THE TECH LEAD**_ NATHAN _**!!!!!!**_
-
-# Game Manager
 # Level Data
+ > This houses the data used by the level manager that is specific for a single level, each time you make a level should also make a level data
+ * Name: this is the name of the level data; this should be perfectly the same as the name of the scene, if not the level data won't connect to the level when in play.
+ * Level Name: if the level has a name you prefer for it to be referred to with place here, this will be displayed rather than the scene.
+ * Next Level: is the scene/level data name for the next level. This is NOT the level name but the actual name of the scene.
+ * menu name: this shouldn't need changing, but in case the main menu name is changed. change it here
+ * num tools: how many tools does the player start within this level?
+ * num Keys: how many keys does the player get on start?
+ * Items: what item the player has on start.
+ * Item Number: what number of the items does the player have
+# Game Manager
+  > this object is held between level
 # Menu Manager
 * Level: all the names of the level that can be played. (ensure correct spelling)
 * Test Scene: name of the test scene. (ensure correct spelling)
