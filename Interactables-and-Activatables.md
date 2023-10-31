@@ -5,7 +5,6 @@ Interactables have 4 Classes;
    * Repair (Variable = 1): Only when the player is in an interaction state of one can they interact with this object. Button Input; Keyboard (1)
    * Destroy (Variable = 2): Only when the player is in an interaction state of Two can they interact with this object. Button Input; Keyboard (2)
    * Spawn Bombs (Variable = 3): When the player is in interaction state of 3 will spawn a bomb
- 
 
 
 ## Creating an Interactable ##
@@ -99,6 +98,8 @@ The door controller will need animation for closing, opening, closed and open to
    * **Message:** _the message played once the player interacts_
 
 ## Non-Interactable, Interactions
+### Non Interactables
+  > to set an object as a non-interactable, give it a tag called non-interactable. this will till when an interaction occur on the object that it should be given a parent that contains an animation that play to cause the effect.
 ### On Collision
   > The standard script for cooling activatable when a through collisions
    * **Check Tag:** _if a specific object, put the tag that should be checked here._
