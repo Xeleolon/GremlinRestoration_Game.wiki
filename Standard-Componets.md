@@ -4,10 +4,11 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 ## Player Movement
 > The single script dedicated to the player contains Movement, Camera Controls, Respawning, and Death.
 
-### Respawn/Death
+**Respawn/Death**
 * Respawn Length: How long before the player respawns after death.
 * Interact Active: can the player currently interact?
-### Player Movement
+
+**Player Movement**
 * Speed: How fast the player can move
 * Stop Speed: How fast the player stops.
 * Jump Force: the force pushing the player up as they jump.
@@ -15,12 +16,15 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 * Air Multiplier: how much additional energy does the player have to go forward, backwards, and side to side when in the air.
 * Ground Drag: how much drag does the player have to apply when on the ground? Use to increase the rate of the player being slowed down.
 * Max Slope Angle: what is the maximum angle a player can climb up?
-### Sliding
+
+**Sliding**
 * Slide Force: the additional max power the slide can have applied to the player.
-### Ground Check
+
+**Ground Check**
 * Player Height: set the player height here to work out how far a ray needs to be sent down to check for ground.
 * what is Ground: pick the layer defined as the ground for the player to use.
-### Animations
+
+**Animations**
 * Camera Animator: put the object with the camera animator here,
 * Hit Ground Animation: Place the name of the animation for hitting ground
 ### Camera Controls
@@ -53,7 +57,8 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 ## Level Manager
 > This script controls the level when in play with its main rule to function as the UI controller and display
 *  Freeze: freeze the entire game from being able to be played
-### Menu Canvas
+
+**Menu Canvas**
 * Menu Canvas: the canvas object for menu UI elements
 * Victory Canvas: the canvas object for victory UI elements
 * Death Canvas: the death object for death UI elements
@@ -63,7 +68,8 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 * Drabable Item: List all four inventory slots that are draggable for the replenishment UI system.
 * Title canvas: the canvas object for Title UI elements
 * Title Text: the text object housing the title text, to alter this text between levels change in the level data.
-### Player UI System
+
+**Player UI System**
 * Change Scene: tick for forcing the change of current displayed icons outside of the play
 * Test On Colors: used outside of playing, it changes the current display of icons' state
 > Zero for off, one for repair only on, two for destroy only on, three for bombspawn only on, and four for all on.
@@ -80,7 +86,8 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 * Dialogue Box: parent containing the dialogue box
 * Animator: the animator on the dialogue box
 * Freeze: Freeze the dialogue box in its current state, stopping it from appearing or disappearing.
-### Dialogue Trigger
+
+**Dialogue Trigger**
 * On Start: does the first dialogue get displayed on the game start?
 * Dialogues: This is a container that houses the text that is displayed when a dialogue is called. To assign a dialogue to an object, count down the list to your desired dialogue _(note you need to count this first one as zero)_ each dialogue has a name, time and sentences, and name for who is given the piece of dialogue, time how long a sentence is displayed for, sentences can have multiple sentences which is be displayed after the time has rang out you can also have one sentence.
 
@@ -94,26 +101,60 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 * Items Parents: the parent container, all the inventor slots
 * key slot: the key inventory slot.
 
-## Player Input
+**Player Input**
 >_**!!!!!!DO NOT TOUCH THIS IS FOR THE NEW INPUT CONTROL SYSTEM IN UNITY!!!!!! DO NOT TOUCH IT WITHOUT CHECKING WITH THE TECH LEAD**_ NATHAN _**!!!!!!**_
-# Level Data
- > This houses the data used by the level manager that is specific for a single level, each time you make a level should also make a level data
- * Name: this is the name of the level data; this should be perfectly the same as the name of the scene, if not the level data won't connect to the level when in play.
+# Data
+> Right-click in the project file tab to open the create menu, go up to create/GremlinTeam/(pick the data type you)
+## Level Data
+ > This houses the data used by the level manager that is specific for a single level; each time you make a level, you should also make a level data
+ * Name: this is the name of the level data; this should be perfectly the same as the name of the scene; if not, the level data won't connect to the level when in play.
  * Level Name: if the level has a name you prefer for it to be referred to with place here, this will be displayed rather than the scene.
  * Next Level: is the scene/level data name for the next level. This is NOT the level name but the actual name of the scene.
- * menu name: this shouldn't need changing, but in case the main menu name is changed. change it here
+ * menu name: this shouldn't need changing, but in case the main menu name is changed. Change it here
  * num tools: how many tools does the player start within this level?
  * num Keys: how many keys does the player get on start?
  * Items: what item the player has on start.
  * Item Number: what number of the items does the player have
+## Item
+ > Name: name of item
+ > Icon: the icon of the object
+ > temp colour: if there is no icon, use the temp colour to show the object
+ > Hidden sprite: place if the object has a hidden sprite
+
 # Game Manager
-  > this object is held between level
+  > This object is held between all scene and stay completely active at all times; this holds all essential elements in-game to keep it running at any time.
+  ## Game Manager Script
+  > this is the GameManager which keep track of setting, level data info and levels unlocked
+  * Level Data: the list of all level data for all scene
+  * unlocked levels: how many levels has been unlocked (in future this will need to be saved)
+  * trophy data: Trophies are items, and each one has a collect status that collaborates with the trophy data.
+  
+  **Setting Data**
+  * Camera Sensitivity: how sensitive is the camera for the player?
+## Level Loader
+> loads and unloads each level
+* Loading Screen: the loading screen canvas object. Held under the game manager object
+* slider: the slider that displays how far along the level it to being fully loaded.
+
+## Debug Controller
+> An in-game debug log for testing open with f1 and type help to see a list of commands
+* show Debug Log: set true to see the debug controller or press f1.
+* Max Popup length: how long can the debug log pop up after a successful command
+* teleport group: a collection of waypoint the player can be moved to around the scene
+* Debug Log Size: How many log can be displayed at a time;
+
+
+**Player Input**
+>_**!!!!!!DO NOT TOUCH THIS IS FOR THE NEW INPUT CONTROL SYSTEM IN UNITY!!!!!! DO NOT TOUCH IT WITHOUT CHECKING WITH THE TECH LEAD**_ NATHAN _**!!!!!!**_
+
 # Menu Manager
-* Level: all the names of the level that can be played. (ensure correct spelling)
+* Level: all the names of the levels that can be played. (ensure correct spelling)
 * Test Scene: name of the test scene. (ensure correct spelling)
 * Test Scene Lock: a check if the test is locked from being accessed by the player.
+* Setting Cavas: The gameObject for setting,
+* setting SLider: place the mouse sensivisty slider here.
 * Level Text: Text object for the current level name.
-* Code Text: a text object for cheat code text. (not working at the moment)
+* Increase/Decrease Level button: these are the button for the increase and decrease the level they are two object for each one the button the other the actual object place the collerating objects here
 
 
 # Check Points
