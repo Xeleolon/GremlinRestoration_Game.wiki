@@ -169,6 +169,10 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 * image: this is only used by the inventory version of this script assign the image object that relates to the item.
 * HiddenSprite: this is used by the replenish target version. This sprite is a basic hidden item used when it is a mob version.
 * pickUPImage: this is the image with the animation for pickup within inventory.
+* animation Max: how long does the animation of object appear for
+* Item Pick Up Animation: The name of the animation must be splet complete correct to work
+* num Text: the text object with the numb of item
+* Text Canvas: the canvas with the num text on
 
 
 ## Debug Command
