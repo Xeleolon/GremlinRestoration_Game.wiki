@@ -137,12 +137,11 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 * slider: the slider that displays how far along the level it to being fully loaded.
 
 ## Debug Controller
-> An in-game debug log for testing open with f1 and type help to see a list of commands
+> An in-game debug log for testing opens with f1, and type help to see a list of commands
 * show Debug Log: set true to see the debug controller or press f1.
 * Max Popup length: how long can the debug log pop up after a successful command
-* teleport group: a collection of waypoint the player can be moved to around the scene
-* Debug Log Size: How many log can be displayed at a time;
-
+* teleport group: a collection of waypoints the player can be moved to around the scene
+* Debug Log Size: How many logs can be displayed at a time;
 
 **Player Input**
 >_**!!!!!!DO NOT TOUCH THIS IS FOR THE NEW INPUT CONTROL SYSTEM IN UNITY!!!!!! DO NOT TOUCH IT WITHOUT CHECKING WITH THE TECH LEAD**_ NATHAN _**!!!!!!**_
@@ -155,9 +154,31 @@ The Player Moves Relies on an empty game object for all movement with a Capsule 
 * setting SLider: place the mouse sensivisty slider here.
 * Level Text: Text object for the current level name.
 * Increase/Decrease Level button: these are the button for the increase and decrease the level they are two object for each one the button the other the actual object place the collerating objects here
+# UI Scripts
+
+## Draggable Item
+ > part of the replenish system this script is in charge of controlling dragging inventory item it assigned to each item that is being moved.
+* image: the UI image being used to display the item variable
+* item: the item that this UI contains
+
+## InventorySlot
+  > Part of the replenish system and the inventory system controls what item is being contained and updating of that item
+* item: the item in the slot; the game adds an item into this slot from inventory on its own. Use this for test only
+* target: is this object part of replenish and the target slot for replenish system.
+* draggeableParent: this is a child of this object referring to the draggable image, with the draggable item script. You assign the draggableImage parent here.
+* image: this is only used by the inventory version of this script assign the image object that relates to the item.
+* HiddenSprite: this is used by the replenish target version. This sprite is a basic hidden item used when it is a mob version.
+* pickUPImage: this is the image with the animation for pickup within inventory.
 
 
-# Check Points
+## Debug Command
+> Script Designed to act as a standard source container for commands in the debug controller; this script is only used by the debug controller.
+
+## Dialogue
+> Script that is sourced by other scripts Different scripts use this to send data of debug or dialogue messages that get displayed to the player
+
+
+## Check Points
 > Uses the prefab already built inside the prefab folder for checkpoints. Relies on the player passing through, destroy itself once used, and updates the player's respawn position.
 * Update Players Size: Simple check to update the player size for the player object.
 
