@@ -97,29 +97,29 @@ Make use of the Trello, with proper labels, weekly sprints and tasks
 # Post Mortem 2nd Semester
 ## What went right / worked well or better than expected?
 
-We had a much more concise and straightforward method of communication this time around. We discussed things much more often, whether in person, on discord or during our weekly meetings.
-Our Trello Board was used much more, and had better management in the form of Nathan @ing us and reminding us to do our Trello cards properly every week.
-Our design and understanding of what we wanted in our 3D assets was laid out early on and was much more concise.
-The implemented assets tended to look like they fit one another and the environments well, despite being made by 3 separate modellers.
-The textures suited thematically and fit together well
-The majority of the issues we/testers discovered were fixed or bypassed.
-Level designs were debated and reworked where necessary but overall were generally good for their intended purposes.
-The Marketing assets and strategies were discussed with the whole group on a regular basis, and we all pitched in to help with what we needed to produce and update.
+* We had a much more concise and straightforward method of communication this time around. We discussed things much more often, whether in person, on discord or during our weekly meetings.
+* Our Trello Board was used much more, and had better management in the form of Nathan @ing us and reminding us to do our Trello cards properly every week.
+* Our design and understanding of what we wanted in our 3D assets was laid out early on and was much more concise.
+* The implemented assets tended to look like they fit one another and the environments well, despite being made by 3 separate modellers.
+* The textures suited thematically and fit together well
+* The majority of the issues we/testers discovered were fixed or bypassed.
+* Level designs were debated and reworked where necessary but overall were generally good for their intended purposes.
+* The Marketing assets and strategies were discussed with the whole group on a regular basis, and we all pitched in to help with what we needed to produce and update.
 
 
 ## What went wrong / didn’t really work?
 
-There were some failed/discontinued ideas that had some work put into them but we didn’t end up using fully.
-The sound system broke occasionally and was rather finicky when we were attempting to implement it in builds.
-Only deciding on and implementing water late into the project, and its shaders in the last few weeks.
-Player model creation became a problem as the in-game uses of the model & its animations kept shifting. Development took too long as a result.
-Multiple vital production roles were being handled by one person, which caused an overall delay in creation of each area. i.e. programmer, sound designer, level designer
-Post PGF, it took a long time for essential decisions on game direction to be made by the whole group. This caused us to lag behind in production as we weren’t on the same page on what we were trying to actually do.
+* There were some failed/discontinued ideas that had some work put into them but we didn’t end up using fully.
+* The sound system broke occasionally and was rather finicky when we were attempting to implement it in builds.
+* Only deciding on and implementing water late into the project, and its shaders in the last few weeks.
+* Player model creation became a problem as the in-game uses of the model & its animations kept shifting. Development took too long as a result.
+* Multiple vital production roles were being handled by one person, which caused an overall delay in creation of each area. i.e. programmer, sound designer, level designer
+* Post PGF, it took a long time for essential decisions on game direction to be made by the whole group. This caused us to lag behind in production as we weren’t on the same page on what we were trying to actually do.
 
 
 ## What would you do differently next time (or if you had your time over)?
 
-Be stricter with deadlines for things. Get things submitted preferably before the last minute.
-A much better discussion at the start on the production timeline and what we expected to get done, as well as amending the expectations after tests with large groups (i.e. pgf)
-Clearly defining the way that levels were going to be made, and how many we could get done in the given timeframe using all the set out methods
-Including the entire team in level development to spread responsibility and allow for shared management of vital areas of production. Something similar should be done by including at least two people in the task of coding; even if the primary coder has to teach the secondary.
+* Be stricter with deadlines for things. Get things submitted preferably before the last minute.
+* A much better discussion at the start on the production timeline and what we expected to get done, as well as amending the expectations after tests with large groups (i.e. pgf)
+* Clearly defining the way that levels were going to be made, and how many we could get done in the given timeframe using all the set out methods
+* Including the entire team in level development to spread responsibility and allow for shared management of vital areas of production. Something similar should be done by including at least two people in the task of coding; even if the primary coder has to teach the secondary.
