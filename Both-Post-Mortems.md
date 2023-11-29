@@ -117,9 +117,9 @@ Make use of the Trello, with proper labels, weekly sprints and tasks
 * Post PGF, it took a long time for essential decisions on game direction to be made by the whole group. This caused us to lag behind in production as we weren’t on the same page on what we were trying to actually do.
 
 
-## What would you do differently next time (or if you had your time over)?
+## What would we do differently next time (or if we had our time over)?
 
 * Be stricter with deadlines for things. Get things submitted preferably before the last minute.
 * A much better discussion at the start on the production timeline and what we expected to get done, as well as amending the expectations after tests with large groups (i.e. pgf)
 * Clearly defining the way that levels were going to be made, and how many we could get done in the given timeframe using all the set out methods
-* Including the entire team in level development to spread responsibility and allow for shared management of vital areas of production. Something similar should be done by including at least two people in the task of coding; even if the primary coder has to teach the secondary.
+* Including the entire team in level development to spread responsibility and allow for shared management of vital areas of production. Something similar should be done by including at least two people in large tasks, like coding; even if the primary coder has to teach the secondary.
